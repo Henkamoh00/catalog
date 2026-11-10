@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "1002",
+  "store": {
+    "name": "Mohammed Bachir Henka",
+    "tagline": "اكتشف منتجاتنا في متجركم",
+    "description": "",
+    "logo": "https://thispersondoesnotexist.com/random-person.jpeg",
+    "coverImage": "https://thispersondoesnotexist.com/random-person.jpeg",
+    "phone": "0655791162",
+    "whatsapp": "",
+    "address": "1st November 1954, El-Oued, 39101, Algeria",
+    "currency": "دج",
+    "showPrices": true
+  },
+  "theme": {
+    "brand": "#ed4912",
+    "brandDark": "#f29e0d",
+    "accent": "#eeaf7c",
+    "pageBg": "#00ccff",
+    "surface": "#ffffff",
+    "text": "#1d183e",
+    "muted": "#54c2ed"
+  },
+  "products": [
+    {
+      "id": "p-1793820742333",
+      "brand": "توتو",
+      "model": "التوتو",
+      "name": "النونو",
+      "price": "123",
+      "image": "https://thispersondoesnotexist.com/random-person.jpeg",
+      "shortDescription": "هضاكا هو وخلاص",
+      "featured": false,
+      "category": "other",
+      "manufacturer": "",
+      "description": "",
+      "attributes": {
+        "modelNumber": "lkklkjg"
+      },
+      "customAttributes": [
+        {
+          "label": "svum hgapk",
+          "value": "5 hours"
+        }
+      ]
+    }
+  ]
+}
