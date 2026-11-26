@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 2,
+  "id": "1001",
+  "store": {
+    "name": "الأنيق للملابس الرجالية",
+    "tagline": "أناقتك تعبّر عن شخصيتك. عند محل الأنيق أنت الكاريزما.",
+    "description": "متجر الأنيق لبيع الملابس الرجاليّة، تنسيق الأوتفيت، تجهيز العرسان، المساعدة في اختيار أوتفيت حسب المناسبة.",
+    "logo": "https://thispersondoesnotexist.com/random-person.jpeg",
+    "coverImage": "https://i.pinimg.com/236x/32/cc/43/32cc4350acaed362d0e15079b5c5788a.jpg",
+    "phone": "0656113270",
+    "whatsapp": "0656113270",
+    "address": "1st November 1954, El-Oued, 39101, Algeria",
+    "currency": "دج",
+    "showPrices": true
+  },
+  "theme": {
+    "brand": "#3b2d45",
+    "brandDark": "#250d3b",
+    "accent": "#d8a65b",
+    "pageBg": "#f6f3ee",
+    "surface": "#ffffff",
+    "text": "#29252d",
+    "muted": "#817b82"
+  },
+  "products": [
+    {
+      "id": "p-1795638473651",
+      "category": "clothing",
+      "brand": "العريس لمقلش",
+      "manufacturer": "N/A",
+      "model": "N/A",
+      "name": "بدلة عريس 2027",
+      "price": "14500",
+      "image": "https://i.pinimg.com/236x/a4/e5/cf/a4e5cf738bccbfa083e3eb45f2189c6e.jpg",
+      "shortDescription": "كوستيم فخامة عالية",
+      "description": "",
+      "attributes": {
+        "size": "xl - xxl - 3xl",
+        "material": "قطن، بوليستار",
+        "color": "أسود",
+        "gender": "بدلات عرس"
+      },
+      "customAttributes": [],
+      "featured": true
+    },
+    {
+      "id": "p-1795638689642",
+      "category": "clothing",
+      "brand": "",
+      "manufacturer": "N/A",
+      "model": "N/A",
+      "name": "بدلة خطوبة راقية",
+      "price": "8900",
+      "image": "https://i.pinimg.com/236x/32/cc/43/32cc4350acaed362d0e15079b5c5788a.jpg",
+      "shortDescription": "بدلة خطوبة واحتفالات رسمية متميّزة.",
+      "description": "",
+      "attributes": {
+        "size": "xl - xxl - 3xl",
+        "material": "قطن، بوليستار",
+        "color": "أسود",
+        "gender": "بدلات عرس"
+      },
+      "customAttributes": [],
+      "featured": true
+    },
+    {
+      "id": "p-1795639296755",
+      "category": "clothing",
+      "brand": "N/A",
+      "manufacturer": "N/A",
+      "model": "N/A",
+      "name": "أوتفيت هيب هوب",
+      "price": "6500",
+      "image": "https://i.pinimg.com/originals/91/60/7d/91607d02174c10703e614b280658963d.png",
+      "shortDescription": "أوتفيت هيب هوب شبابي",
+      "description": "",
+      "attributes": {
+        "size": "xl - xxl - 3xl",
+        "material": "جينز",
+        "gender": "شبابي (هيب هوب)"
+      },
+      "customAttributes": [],
+      "featured": false
+    },
+    {
+      "id": "p-1795639475483",
+      "category": "clothing",
+      "brand": "N/A",
+      "manufacturer": "N/A",
+      "model": "N/A",
+      "name": "أوتفيت مراهقين",
+      "price": "5000",
+      "image": "https://i.pinimg.com/236x/07/5a/78/075a7853a5623e25803af6adaea02ed8.jpg",
+      "shortDescription": "ستيل شبابي للمراهقين",
+      "description": "",
+      "attributes": {
+        "size": "xl - xxl - 3xl",
+        "color": "بيج",
+        "gender": "مراهقين"
+      },
+      "customAttributes": [],
+      "featured": false
+    },
+    {
+      "id": "p-1795640023715",
+      "category": "clothing",
+      "brand": "N/A",
+      "manufacturer": "N/A",
+      "model": "N/A",
+      "name": "أوتفيت مودارن كلاسيك",
+      "price": "12000",
+      "image": "https://i.pinimg.com/736x/5c/85/d6/5c85d6f5e670d0ca965db8d454c92978.jpg",
+      "shortDescription": "ستيل كلاسيك عصري",
+      "description": "",
+      "attributes": {
+        "size": "xl - xxl - 3xl",
+        "color": "بيج"
+      },
+      "customAttributes": [],
+      "featured": true
+    },
+    {
+      "id": "p-1795640494618",
+      "category": "accessories",
+      "brand": "",
+      "manufacturer": "N/A",
+      "model": "N/A",
+      "name": "ساعة ستيل كلاسيكي",
+      "price": "4500",
+      "image": "https://i.pinimg.com/736x/64/48/2c/64482c1984a5164e3d648d516f555e38.jpg",
+      "shortDescription": "ساعة رجالية ستيل كلاسيكي",
+      "description": "",
+      "attributes": {
+        "material": "جلد",
+        "color": "بني"
+      },
+      "customAttributes": [],
+      "featured": false
+    }
+  ]
+}
