@@ -16,6 +16,46 @@
   <script src="js/nav.js" defer></script>
 </head>
 <body>
+  <!-- Icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-mark" viewBox="0 0 24 24">
+        <rect x="3" y="3" width="8" height="8" rx="2.4"/>
+        <rect x="13" y="3" width="8" height="8" rx="2.4" opacity=".5"/>
+        <rect x="3" y="13" width="8" height="8" rx="2.4" opacity=".5"/>
+        <rect x="13" y="13" width="8" height="8" rx="2.4"/>
+      </symbol>
+      <symbol id="i-sparkle" viewBox="0 0 24 24">
+        <path d="M12 2.5l2.2 6.3 6.3 2.2-6.3 2.2L12 19.5l-2.2-6.3-6.3-2.2 6.3-2.2zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/>
+      </symbol>
+      <symbol id="i-grid" viewBox="0 0 24 24">
+        <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+        <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+        <rect x="14" y="14" width="7" height="7" rx="1.5"/>
+        <rect x="3" y="14" width="7" height="7" rx="1.5"/>
+      </symbol>
+      <symbol id="i-drop" viewBox="0 0 24 24">
+        <path d="M12 3s6 6.2 6 10.5a6 6 0 0 1-12 0C6 9.2 12 3 12 3z"/>
+      </symbol>
+      <symbol id="i-share" viewBox="0 0 24 24">
+        <circle cx="18" cy="5" r="3"/>
+        <circle cx="6" cy="12" r="3"/>
+        <circle cx="18" cy="19" r="3"/>
+        <path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/>
+      </symbol>
+      <symbol id="i-link" viewBox="0 0 24 24">
+        <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+        <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+      </symbol>
+      <symbol id="i-chat" viewBox="0 0 24 24">
+        <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22z"/>
+      </symbol>
+      <symbol id="i-check" viewBox="0 0 24 24">
+        <path d="M5 12.5l4.5 4.5L19 7.5"/>
+      </symbol>
+    </defs>
+  </svg>
+
   <div class="topline">
     <div class="topline-inner">
       <span class="topline-mark"></span>
@@ -28,7 +68,7 @@
     <a class="brand" id="store-brand" href="#top">
       <span class="brand-symbol">
         <img id="store-logo" class="store-logo hidden" alt="شعار المتجر">
-        <span class="brand-monogram" aria-hidden="true">ك</span>
+        <span class="brand-monogram" aria-hidden="true"><svg class="brand-mark"><use href="#i-mark"/></svg></span>
       </span>
       <span class="brand-copy">
         <strong id="store-name">كتالوج رقمي</strong>
@@ -42,7 +82,7 @@
       <a href="#products">الكتالوج</a>
       <a href="#contact">تواصل معنا</a>
     </nav>
-    <a class="contact-link" id="header-contact" href="#contact"><span>تواصل معنا</span><b aria-hidden="true">↗</b></a>
+    <a class="contact-link" id="header-contact" href="#contact"><span>تواصل معنا</span><b aria-hidden="true"></b></a>
     <a class="home-link hidden" id="not-found-home" href="./">العودة إلى الصفحة الرئيسية</a>
   </header>
 
@@ -65,11 +105,11 @@
         <h1>كل منتجاتك.<br><em>في رابط واحد.</em></h1>
         <p>حوّل صور منتجاتك وتفاصيلها إلى كتالوج رقمي أنيق، يسهل على عملائك تصفحه ومشاركته في أي وقت.</p>
         <div class="landing-actions">
-          <a class="button primary" href="#request-catalog">أنشئ كتالوج متجرك <span>↗</span></a>
-          <a class="text-action" id="portfolio-link" href="#portfolio">اكتشف كيف يعمل <span>↓</span></a>
+          <a class="button primary ico ico-ur" href="#request-catalog">أنشئ كتالوج متجرك</a>
+          <a class="text-action ico ico-down" id="portfolio-link" href="#portfolio">اكتشف كيف يعمل</a>
         </div>
         <div class="landing-proof">
-          <div class="proof-avatars"><i>ر</i><i>م</i><i>ت</i></div>
+          <span class="proof-check" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span>
           <span>عرض احترافي يليق بمنتجاتك</span>
         </div>
       </div>
@@ -79,12 +119,12 @@
         <div class="mock-window">
           <div class="mock-toolbar"><span class="mock-dots"><i></i><i></i><i></i></span><span>yourstore.catalog</span><span class="mock-menu">•••</span></div>
           <div class="mock-store-head">
-            <div class="mock-store-logo">م</div>
+            <div class="mock-store-logo"><svg class="brand-mark"><use href="#i-mark"/></svg></div>
             <div><b>متجرك</b><small>اكتشف مجموعتنا</small></div>
             <span class="mock-follow">تواصل</span>
           </div>
-          <div class="mock-cover"><span>اكتشف<br>اختياراتنا</span><i>✳</i></div>
-          <div class="mock-label"><b>منتجات مختارة</b><span>عرض الكل ←</span></div>
+          <div class="mock-cover"><span>اكتشف<br>اختياراتنا</span><i><svg class="icon icon-solid"><use href="#i-sparkle"/></svg></i></div>
+          <div class="mock-label"><b>منتجات مختارة</b><span class="ico ico-left">عرض الكل</span></div>
           <div class="mock-products">
             <div class="mock-product">
               <div class="mock-product-img bike-shape"><i></i></div>
@@ -98,8 +138,8 @@
             </div>
           </div>
         </div>
-        <div class="floating-note note-top"><span>✦</span><div><b>هوية متجرك</b><small>ألوانك وشعارك</small></div></div>
-        <div class="floating-note note-bottom"><span>↗</span><div><b>رابط واحد</b><small>سهل المشاركة</small></div></div>
+        <div class="floating-note note-top"><span><svg class="icon"><use href="#i-drop"/></svg></span><div><b>هوية متجرك</b><small>ألوانك وشعارك</small></div></div>
+        <div class="floating-note note-bottom"><span><svg class="icon"><use href="#i-link"/></svg></span><div><b>رابط واحد</b><small>سهل المشاركة</small></div></div>
         <span class="visual-orbit orbit-a"></span>
         <span class="visual-orbit orbit-b"></span>
       </div>
@@ -121,21 +161,21 @@
       <div class="feature-grid">
         <article class="feature-card feature-dark">
           <span class="feature-number">01 / ORGANIZE</span>
-          <div class="feature-icon">▦</div>
+          <div class="feature-icon"><svg class="icon"><use href="#i-grid"/></svg></div>
           <h3>عرض منظّم</h3>
           <p>صور وأسعار ومواصفات كل منتج في بطاقة واضحة وصفحة تفاصيل مستقلة.</p>
           <span class="feature-line"></span>
         </article>
         <article class="feature-card">
           <span class="feature-number">02 / IDENTITY</span>
-          <div class="feature-icon">◈</div>
+          <div class="feature-icon"><svg class="icon"><use href="#i-drop"/></svg></div>
           <h3>هوية تشبهك</h3>
           <p>ألوان وشعار وبيانات متجرك ضمن واجهة متناسقة ومخصصة لنشاطك.</p>
           <span class="feature-line"></span>
         </article>
         <article class="feature-card">
           <span class="feature-number">03 / SHARE</span>
-          <div class="feature-icon">↗</div>
+          <div class="feature-icon"><svg class="icon"><use href="#i-share"/></svg></div>
           <h3>مشاركة سهلة</h3>
           <p>أرسل رابط الكتالوج عبر واتساب أو شبكات التواصل بدلاً من عشرات الصور.</p>
           <span class="feature-line"></span>
@@ -148,13 +188,13 @@
         <span class="eyebrow">مصمم للعرض اليومي</span>
         <h2>تفاصيل أكثر.<br>محادثات أقل.</h2>
         <p>عندما يسأل العميل عن المنتجات أو الأسعار، أرسل له رابطاً واحداً يحتوي على ما يحتاج معرفته، واترك له حرية التصفح والاختيار.</p>
-        <a href="#request-catalog" class="button light-button">اطلب كتالوجك <span>↗</span></a>
+        <a href="#request-catalog" class="button light-button ico ico-ur">اطلب كتالوجك</a>
       </div>
       <div class="showcase-art">
         <div class="showcase-card sc-back"><span>YOUR BRAND</span><div class="sc-lines"></div></div>
         <div class="showcase-card sc-front">
-          <div class="sc-head"><i>م</i><span>كتالوج متجرك</span><b>•••</b></div>
-          <div class="sc-image"><span>اختيارات<br>هذا الموسم</span><i>✳</i></div>
+          <div class="sc-head"><i><svg class="brand-mark"><use href="#i-mark"/></svg></i><span>كتالوج متجرك</span><b>•••</b></div>
+          <div class="sc-image"><span>اختيارات<br>هذا الموسم</span><i><svg class="icon icon-solid"><use href="#i-sparkle"/></svg></i></div>
           <div class="sc-details">
             <b>اكتشف التشكيلة</b>
             <span>منتجات مختارة بعناية</span>
@@ -171,18 +211,18 @@
           <h2>امنح منتجاتك<br>المساحة التي تستحقها.</h2>
           <p>تواصل لطلب كتالوج رقمي مخصص لنشاطك التجاري.</p>
         </div>
-        <a class="button primary" id="request-catalog-link" href="#request-catalog">اطلب كتالوجاً لمتجرك <span>↗</span></a>
+        <a class="button primary ico ico-ur" id="request-catalog-link" href="#request-catalog">اطلب كتالوجاً لمتجرك</a>
         <span class="request-decoration">كتالوج</span>
       </div>
     </section>
 
     <footer class="landing-footer">
       <a class="brand footer-brand" href="#landing-page">
-        <span class="brand-symbol"><span class="brand-monogram">ك</span></span>
+        <span class="brand-symbol"><span class="brand-monogram"><svg class="brand-mark"><use href="#i-mark"/></svg></span></span>
         <span class="brand-copy"><strong>كتالوج رقمي</strong><small>منتجاتك في رابط واحد</small></span>
       </a>
       <span>حلول رقمية لعرض المنتجات</span>
-      <a href="#landing-page">العودة للأعلى ↑</a>
+      <a class="ico ico-up" href="#landing-page">العودة للأعلى</a>
     </footer>
   </main>
 
@@ -194,14 +234,14 @@
           <p class="eyebrow"><span class="eyebrow-dot"></span> أهلاً بك في متجرنا</p>
           <h1 id="hero-title">اكتشف منتجاتنا</h1>
           <p id="store-description" class="muted"></p>
-          <a class="hero-action" href="#products">تصفّح المنتجات <span>↓</span></a>
-          <div class="hero-trust"><span>✦</span> تصفّح التفاصيل واختر ما يناسبك</div>
+          <a class="hero-action ico ico-down" href="#products">تصفّح المنتجات</a>
+          <div class="hero-trust"><svg class="icon icon-solid" aria-hidden="true"><use href="#i-sparkle"/></svg> تصفّح التفاصيل واختر ما يناسبك</div>
         </div>
         <div class="hero-art" aria-hidden="true">
           <div class="hero-art-ring ring-one"></div>
           <div class="hero-art-ring ring-two"></div>
           <div class="hero-art-core">
-            <span class="hero-art-star">✳</span>
+            <span class="hero-art-star"><svg class="icon icon-solid"><use href="#i-sparkle"/></svg></span>
             <span class="hero-art-label">اختيارات<br>تستحق الاكتشاف</span>
           </div>
           <span class="hero-art-caption">CURATED FOR YOU</span>
@@ -224,14 +264,14 @@
       <section id="empty-state" class="empty-state hidden">لا توجد منتجات معروضة حالياً.</section>
 
       <section id="contact" class="contact-panel">
-        <div class="contact-symbol">↗</div>
+        <div class="contact-symbol"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg></div>
         <div class="contact-copy">
           <p class="eyebrow">نحن هنا لمساعدتك</p>
           <h2>هل لديك سؤال حول أحد المنتجات؟</h2>
           <p id="store-address" class="muted"></p>
         </div>
         <div class="contact-actions">
-          <a id="whatsapp-link" class="button primary" target="_blank" rel="noopener">تواصل عبر واتساب ↗</a>
+          <a id="whatsapp-link" class="button primary ico ico-ur" target="_blank" rel="noopener">تواصل عبر واتساب</a>
           <a id="phone-link" class="button secondary">اتصال</a>
         </div>
       </section>
@@ -239,8 +279,12 @@
 
     <footer class="footer">
       <span id="footer-store-name">كتالوج المتجر</span>
-      <span>© <span id="year"></span> جميع الحقوق محفوظة</span>
-      <a href="#top">العودة للأعلى ↑</a>
+      <span class="footer-credit">
+        <span dir="ltr">© <span id="year"></span></span> 
+        <a class="powered-by" href="https://henkamoh00.github.io/catalog/" target="_blank" rel="noopener">منصة كتالوج</a>. 
+        جميع الحقوق محفوظة.
+      </span>
+      <a class="ico ico-up" href="#top">العودة للأعلى</a>
     </footer>
     <div id="error-state" class="error-state hidden">تعذر تحميل الكتالوج. تحقق من الرابط أو تواصل مع المتجر.</div>
   </div>
