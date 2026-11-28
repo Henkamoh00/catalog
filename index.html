@@ -1,41 +1,248 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#101b2a"><meta name="description" content="كتالوج رقمي أنيق يعرض منتجات المتاجر في رابط واحد.">
-  <title>كتالوج رقمي لمتجرك</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/catalog.css"><script type="module" src="js/catalog.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101b2a">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="كتالوج رقمي أنيق يعرض منتجات المتاجر في رابط واحد.">
+  <title>كتالوج رقمي لمتجرك</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23101b2a'/%3E%3Ccircle cx='32' cy='32' r='10' fill='%23dcbc8c'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400..800&family=DM+Sans:wght@500..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/catalog.css">
+  <script type="module" src="js/catalog.js"></script>
+  <script src="js/nav.js" defer></script>
 </head>
 <body>
-  <div class="topline"><div class="topline-inner"><span class="topline-mark"></span><span>تجربة تسوّق أكثر وضوحاً وتنظيماً</span><span class="topline-note">كتالوجك الرقمي، متاح في كل وقت</span></div></div>
+  <div class="topline">
+    <div class="topline-inner">
+      <span class="topline-mark"></span>
+      <span>تجربة تسوّق أكثر وضوحاً وتنظيماً</span>
+      <span class="topline-note">كتالوجك الرقمي، متاح في كل وقت</span>
+    </div>
+  </div>
+
   <header class="site-header" id="site-header">
-    <a class="brand" id="store-brand" href="#top"><span class="brand-symbol"><img id="store-logo" class="store-logo hidden" alt="شعار المتجر"><span class="brand-monogram" aria-hidden="true">ك</span></span><span class="brand-copy"><strong id="store-name">كتالوج رقمي</strong><small>واجهة عرض المنتجات</small></span></a>
-    <nav class="main-nav" aria-label="التنقل الرئيسي"><a href="#top">الرئيسية</a><a href="#products">الكتالوج</a><a href="#contact">تواصل معنا</a></nav>
+    <a class="brand" id="store-brand" href="#top">
+      <span class="brand-symbol">
+        <img id="store-logo" class="store-logo hidden" alt="شعار المتجر">
+        <span class="brand-monogram" aria-hidden="true">ك</span>
+      </span>
+      <span class="brand-copy">
+        <strong id="store-name">كتالوج رقمي</strong>
+        <small>واجهة عرض المنتجات</small>
+      </span>
+    </a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-controls="main-nav">
+    <label for="nav-toggle" class="nav-burger"><span class="sr-only">القائمة</span><i></i><i></i><i></i></label>
+    <nav class="main-nav" id="main-nav" aria-label="التنقل الرئيسي">
+      <a href="#top">الرئيسية</a>
+      <a href="#products">الكتالوج</a>
+      <a href="#contact">تواصل معنا</a>
+    </nav>
     <a class="contact-link" id="header-contact" href="#contact"><span>تواصل معنا</span><b aria-hidden="true">↗</b></a>
     <a class="home-link hidden" id="not-found-home" href="./">العودة إلى الصفحة الرئيسية</a>
   </header>
-  <main id="not-found-page" class="not-found-page hidden"><div class="not-found-card"><span class="not-found-code">404</span><p class="eyebrow">الرابط غير متاح</p><h1>لم نعثر على هذا المتجر</h1><p>قد يكون الرابط غير صحيح أو أن الكتالوج لم يعد متاحاً. تحقق من الرابط وحاول مرة أخرى.</p><a class="button primary" href="./">العودة إلى الرئيسية</a></div></main>
+
+  <main id="not-found-page" class="not-found-page hidden">
+    <div class="not-found-card">
+      <span class="not-found-code">404</span>
+      <p class="eyebrow">الرابط غير متاح</p>
+      <h1>لم نعثر على هذا المتجر</h1>
+      <p>قد يكون الرابط غير صحيح أو أن الكتالوج لم يعد متاحاً. تحقق من الرابط وحاول مرة أخرى.</p>
+      <a class="button primary" href="./">العودة إلى الرئيسية</a>
+    </div>
+  </main>
+
   <div id="preview-notice" class="preview-notice hidden">وضع المعاينة — التغييرات غير محفوظة</div>
 
   <main id="landing-page" class="landing-page hidden">
     <section class="landing-hero" id="landing-page-top">
-      <div class="landing-copy"><span class="landing-chip"><i></i> طريقة أذكى لعرض منتجاتك</span><h1>كل منتجاتك.<br><em>في رابط واحد.</em></h1><p>حوّل صور منتجاتك وتفاصيلها إلى كتالوج رقمي أنيق، يسهل على عملائك تصفحه ومشاركته في أي وقت.</p><div class="landing-actions"><a class="button primary" href="#request-catalog">أنشئ كتالوج متجرك <span>↗</span></a><a class="text-action" id="portfolio-link" href="#portfolio">اكتشف كيف يعمل <span>↓</span></a></div><div class="landing-proof"><div class="proof-avatars"><i>ر</i><i>م</i><i>ت</i></div><span>عرض احترافي يليق بمنتجاتك</span></div></div>
-      <div class="landing-visual" aria-label="معاينة توضيحية لكتالوج المنتجات"><div class="visual-glow"></div><div class="mock-window"><div class="mock-toolbar"><span class="mock-dots"><i></i><i></i><i></i></span><span>yourstore.catalog</span><span class="mock-menu">•••</span></div><div class="mock-store-head"><div class="mock-store-logo">م</div><div><b>متجرك</b><small>اكتشف مجموعتنا</small></div><span class="mock-follow">تواصل</span></div><div class="mock-cover"><span>اكتشف<br>اختياراتنا</span><i>✳</i></div><div class="mock-label"><b>منتجات مختارة</b><span>عرض الكل ←</span></div><div class="mock-products"><div class="mock-product"><div class="mock-product-img bike-shape"><i></i></div><b>دراجة Urban X</b><small>ابتداءً من 185,000 دج</small></div><div class="mock-product"><div class="mock-product-img bag-shape"><i></i></div><b>تصميم عصري</b><small>جودة تستحق الاختيار</small></div></div></div><div class="floating-note note-top"><span>✦</span><div><b>هوية متجرك</b><small>ألوانك وشعارك</small></div></div><div class="floating-note note-bottom"><span>↗</span><div><b>رابط واحد</b><small>سهل المشاركة</small></div></div><span class="visual-orbit orbit-a"></span><span class="visual-orbit orbit-b"></span></div>
+      <div class="landing-copy">
+        <span class="landing-chip"><i></i> طريقة أذكى لعرض منتجاتك</span>
+        <h1>كل منتجاتك.<br><em>في رابط واحد.</em></h1>
+        <p>حوّل صور منتجاتك وتفاصيلها إلى كتالوج رقمي أنيق، يسهل على عملائك تصفحه ومشاركته في أي وقت.</p>
+        <div class="landing-actions">
+          <a class="button primary" href="#request-catalog">أنشئ كتالوج متجرك <span>↗</span></a>
+          <a class="text-action" id="portfolio-link" href="#portfolio">اكتشف كيف يعمل <span>↓</span></a>
+        </div>
+        <div class="landing-proof">
+          <div class="proof-avatars"><i>ر</i><i>م</i><i>ت</i></div>
+          <span>عرض احترافي يليق بمنتجاتك</span>
+        </div>
+      </div>
+
+      <div class="landing-visual" role="img" aria-label="معاينة توضيحية لكتالوج المنتجات">
+        <div class="visual-glow"></div>
+        <div class="mock-window">
+          <div class="mock-toolbar"><span class="mock-dots"><i></i><i></i><i></i></span><span>yourstore.catalog</span><span class="mock-menu">•••</span></div>
+          <div class="mock-store-head">
+            <div class="mock-store-logo">م</div>
+            <div><b>متجرك</b><small>اكتشف مجموعتنا</small></div>
+            <span class="mock-follow">تواصل</span>
+          </div>
+          <div class="mock-cover"><span>اكتشف<br>اختياراتنا</span><i>✳</i></div>
+          <div class="mock-label"><b>منتجات مختارة</b><span>عرض الكل ←</span></div>
+          <div class="mock-products">
+            <div class="mock-product">
+              <div class="mock-product-img bike-shape"><i></i></div>
+              <b>دراجة Urban X</b>
+              <small>ابتداءً من 185,000 دج</small>
+            </div>
+            <div class="mock-product">
+              <div class="mock-product-img bag-shape"><i></i></div>
+              <b>تصميم عصري</b>
+              <small>جودة تستحق الاختيار</small>
+            </div>
+          </div>
+        </div>
+        <div class="floating-note note-top"><span>✦</span><div><b>هوية متجرك</b><small>ألوانك وشعارك</small></div></div>
+        <div class="floating-note note-bottom"><span>↗</span><div><b>رابط واحد</b><small>سهل المشاركة</small></div></div>
+        <span class="visual-orbit orbit-a"></span>
+        <span class="visual-orbit orbit-b"></span>
+      </div>
       <div class="landing-side-label">DIGITAL CATALOG EXPERIENCE</div>
     </section>
-    <section class="landing-stats"><div><strong>01</strong><span>رابط واحد لكل منتجاتك</span></div><div><strong>24/7</strong><span>متاح لعملائك في أي وقت</span></div><div><strong>100%</strong><span>متوافق مع الهاتف والحاسوب</span></div></section>
-    <section class="landing-section how-section" id="how-it-works"><div class="section-intro"><span class="eyebrow">ببساطة ووضوح</span><h2>من صور متفرقة<br>إلى تجربة متكاملة.</h2><p>نرتّب منتجاتك في مساحة رقمية واحدة، بتصميم يعكس نشاطك ويجعل الوصول إلى التفاصيل أسهل.</p></div><div class="feature-grid"><article class="feature-card feature-dark"><span class="feature-number">01 / ORGANIZE</span><div class="feature-icon">▦</div><h3>عرض منظّم</h3><p>صور وأسعار ومواصفات كل منتج في بطاقة واضحة وصفحة تفاصيل مستقلة.</p><span class="feature-line"></span></article><article class="feature-card"><span class="feature-number">02 / IDENTITY</span><div class="feature-icon">◈</div><h3>هوية تشبهك</h3><p>ألوان وشعار وبيانات متجرك ضمن واجهة متناسقة ومخصصة لنشاطك.</p><span class="feature-line"></span></article><article class="feature-card"><span class="feature-number">03 / SHARE</span><div class="feature-icon">↗</div><h3>مشاركة سهلة</h3><p>أرسل رابط الكتالوج عبر واتساب أو شبكات التواصل بدلاً من عشرات الصور.</p><span class="feature-line"></span></article></div></section>
-    <section class="landing-showcase" id="portfolio"><div class="showcase-copy"><span class="eyebrow">مصمم للعرض اليومي</span><h2>تفاصيل أكثر.<br>محادثات أقل.</h2><p>عندما يسأل العميل عن المنتجات أو الأسعار، أرسل له رابطاً واحداً يحتوي على ما يحتاج معرفته، واترك له حرية التصفح والاختيار.</p><a href="#request-catalog" class="button light-button">اطلب كتالوجك <span>↗</span></a></div><div class="showcase-art"><div class="showcase-card sc-back"><span>YOUR BRAND</span><div class="sc-lines"></div></div><div class="showcase-card sc-front"><div class="sc-head"><i>م</i><span>كتالوج متجرك</span><b>•••</b></div><div class="sc-image"><span>اختيارات<br>هذا الموسم</span><i>✳</i></div><div class="sc-details"><b>اكتشف التشكيلة</b><span>منتجات مختارة بعناية</span><div><i></i><i></i><i></i></div></div></div></div></section>
-    <section class="landing-section request-section" id="request-catalog"><div class="request-card"><div><span class="eyebrow">لنبدأ معاً</span><h2>امنح منتجاتك<br>المساحة التي تستحقها.</h2><p>تواصل لطلب كتالوج رقمي مخصص لنشاطك التجاري.</p></div><a class="button primary" id="request-catalog-link" href="#request-catalog">اطلب كتالوجاً لمتجرك <span>↗</span></a><span class="request-decoration">كتالوج</span></div></section>
-    <footer class="landing-footer"><a class="brand footer-brand" href="#landing-page"><span class="brand-symbol"><span class="brand-monogram">ك</span></span><span class="brand-copy"><strong>كتالوج رقمي</strong><small>منتجاتك في رابط واحد</small></span></a><span>حلول رقمية لعرض المنتجات</span><a href="#landing-page">العودة للأعلى ↑</a></footer>
+
+    <section class="landing-stats">
+      <div><strong>01</strong><span>رابط واحد لكل منتجاتك</span></div>
+      <div><strong>24/7</strong><span>متاح لعملائك في أي وقت</span></div>
+      <div><strong>100%</strong><span>متوافق مع الهاتف والحاسوب</span></div>
+    </section>
+
+    <section class="landing-section how-section" id="how-it-works">
+      <div class="section-intro">
+        <span class="eyebrow">ببساطة ووضوح</span>
+        <h2>من صور متفرقة<br>إلى تجربة متكاملة.</h2>
+        <p>نرتّب منتجاتك في مساحة رقمية واحدة، بتصميم يعكس نشاطك ويجعل الوصول إلى التفاصيل أسهل.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card feature-dark">
+          <span class="feature-number">01 / ORGANIZE</span>
+          <div class="feature-icon">▦</div>
+          <h3>عرض منظّم</h3>
+          <p>صور وأسعار ومواصفات كل منتج في بطاقة واضحة وصفحة تفاصيل مستقلة.</p>
+          <span class="feature-line"></span>
+        </article>
+        <article class="feature-card">
+          <span class="feature-number">02 / IDENTITY</span>
+          <div class="feature-icon">◈</div>
+          <h3>هوية تشبهك</h3>
+          <p>ألوان وشعار وبيانات متجرك ضمن واجهة متناسقة ومخصصة لنشاطك.</p>
+          <span class="feature-line"></span>
+        </article>
+        <article class="feature-card">
+          <span class="feature-number">03 / SHARE</span>
+          <div class="feature-icon">↗</div>
+          <h3>مشاركة سهلة</h3>
+          <p>أرسل رابط الكتالوج عبر واتساب أو شبكات التواصل بدلاً من عشرات الصور.</p>
+          <span class="feature-line"></span>
+        </article>
+      </div>
+    </section>
+
+    <section class="landing-showcase" id="portfolio">
+      <div class="showcase-copy">
+        <span class="eyebrow">مصمم للعرض اليومي</span>
+        <h2>تفاصيل أكثر.<br>محادثات أقل.</h2>
+        <p>عندما يسأل العميل عن المنتجات أو الأسعار، أرسل له رابطاً واحداً يحتوي على ما يحتاج معرفته، واترك له حرية التصفح والاختيار.</p>
+        <a href="#request-catalog" class="button light-button">اطلب كتالوجك <span>↗</span></a>
+      </div>
+      <div class="showcase-art">
+        <div class="showcase-card sc-back"><span>YOUR BRAND</span><div class="sc-lines"></div></div>
+        <div class="showcase-card sc-front">
+          <div class="sc-head"><i>م</i><span>كتالوج متجرك</span><b>•••</b></div>
+          <div class="sc-image"><span>اختيارات<br>هذا الموسم</span><i>✳</i></div>
+          <div class="sc-details">
+            <b>اكتشف التشكيلة</b>
+            <span>منتجات مختارة بعناية</span>
+            <div><i></i><i></i><i></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="landing-section request-section" id="request-catalog">
+      <div class="request-card">
+        <div>
+          <span class="eyebrow">لنبدأ معاً</span>
+          <h2>امنح منتجاتك<br>المساحة التي تستحقها.</h2>
+          <p>تواصل لطلب كتالوج رقمي مخصص لنشاطك التجاري.</p>
+        </div>
+        <a class="button primary" id="request-catalog-link" href="#request-catalog">اطلب كتالوجاً لمتجرك <span>↗</span></a>
+        <span class="request-decoration">كتالوج</span>
+      </div>
+    </section>
+
+    <footer class="landing-footer">
+      <a class="brand footer-brand" href="#landing-page">
+        <span class="brand-symbol"><span class="brand-monogram">ك</span></span>
+        <span class="brand-copy"><strong>كتالوج رقمي</strong><small>منتجاتك في رابط واحد</small></span>
+      </a>
+      <span>حلول رقمية لعرض المنتجات</span>
+      <a href="#landing-page">العودة للأعلى ↑</a>
+    </footer>
   </main>
 
   <div id="catalog-app" class="hidden">
     <main id="top" class="container">
-      <section class="hero"><img id="hero-cover-image" class="hero-cover-image hidden" alt="" aria-hidden="true"><div class="hero-copy"><p class="eyebrow"><span class="eyebrow-dot"></span> أهلاً بك في متجرنا</p><h1 id="hero-title">اكتشف منتجاتنا</h1><p id="store-description" class="muted"></p><a class="hero-action" href="#products">تصفّح المنتجات <span>↓</span></a><div class="hero-trust"><span>✦</span> تصفّح التفاصيل واختر ما يناسبك</div></div><div class="hero-art" aria-hidden="true"><div class="hero-art-ring ring-one"></div><div class="hero-art-ring ring-two"></div><div class="hero-art-core"><span class="hero-art-star">✳</span><span class="hero-art-label">اختيارات<br>تستحق الاكتشاف</span></div><span class="hero-art-caption">CURATED FOR YOU</span></div><span class="hero-index" aria-hidden="true">01 <i></i> 03</span></section>
-      <section id="products" class="products-section"><div class="section-head"><div><p class="eyebrow section-kicker">تشكيلة المتجر</p><h2>اكتشف المنتجات</h2><p class="section-subtitle">تعرّف على المنتجات ومواصفاتها، واختر ما يناسب احتياجك.</p></div><span id="product-count" class="count"></span></div><section id="products-grid" class="products-grid" aria-live="polite"></section></section>
+      <section class="hero">
+        <img id="hero-cover-image" class="hero-cover-image hidden" alt="" aria-hidden="true">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> أهلاً بك في متجرنا</p>
+          <h1 id="hero-title">اكتشف منتجاتنا</h1>
+          <p id="store-description" class="muted"></p>
+          <a class="hero-action" href="#products">تصفّح المنتجات <span>↓</span></a>
+          <div class="hero-trust"><span>✦</span> تصفّح التفاصيل واختر ما يناسبك</div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="hero-art-ring ring-one"></div>
+          <div class="hero-art-ring ring-two"></div>
+          <div class="hero-art-core">
+            <span class="hero-art-star">✳</span>
+            <span class="hero-art-label">اختيارات<br>تستحق الاكتشاف</span>
+          </div>
+          <span class="hero-art-caption">CURATED FOR YOU</span>
+        </div>
+        <span class="hero-index" aria-hidden="true">01 <i></i> 03</span>
+      </section>
+
+      <section id="products" class="products-section">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow section-kicker">تشكيلة المتجر</p>
+            <h2>اكتشف المنتجات</h2>
+            <p class="section-subtitle">تعرّف على المنتجات ومواصفاتها، واختر ما يناسب احتياجك.</p>
+          </div>
+          <span id="product-count" class="count"></span>
+        </div>
+        <section id="products-grid" class="products-grid" aria-live="polite"></section>
+      </section>
+
       <section id="empty-state" class="empty-state hidden">لا توجد منتجات معروضة حالياً.</section>
-      <section id="contact" class="contact-panel"><div class="contact-symbol">↗</div><div class="contact-copy"><p class="eyebrow">نحن هنا لمساعدتك</p><h2>هل لديك سؤال حول أحد المنتجات؟</h2><p id="store-address" class="muted"></p></div><div class="contact-actions"><a id="whatsapp-link" class="button primary" target="_blank" rel="noopener">تواصل عبر واتساب ↗</a><a id="phone-link" class="button secondary">اتصال</a></div></section>
-    </main><footer class="footer"><span id="footer-store-name">كتالوج المتجر</span><span>© <span id="year"></span> جميع الحقوق محفوظة</span><a href="#top">العودة للأعلى ↑</a></footer><div id="error-state" class="error-state hidden">تعذر تحميل الكتالوج. تحقق من الرابط أو تواصل مع المتجر.</div>
+
+      <section id="contact" class="contact-panel">
+        <div class="contact-symbol">↗</div>
+        <div class="contact-copy">
+          <p class="eyebrow">نحن هنا لمساعدتك</p>
+          <h2>هل لديك سؤال حول أحد المنتجات؟</h2>
+          <p id="store-address" class="muted"></p>
+        </div>
+        <div class="contact-actions">
+          <a id="whatsapp-link" class="button primary" target="_blank" rel="noopener">تواصل عبر واتساب ↗</a>
+          <a id="phone-link" class="button secondary">اتصال</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span id="footer-store-name">كتالوج المتجر</span>
+      <span>© <span id="year"></span> جميع الحقوق محفوظة</span>
+      <a href="#top">العودة للأعلى ↑</a>
+    </footer>
+    <div id="error-state" class="error-state hidden">تعذر تحميل الكتالوج. تحقق من الرابط أو تواصل مع المتجر.</div>
   </div>
-</body></html>
+</body>
+</html>
