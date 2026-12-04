@@ -1,49 +1,205 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "1002",
   "store": {
-    "name": "Mohammed Bachir Henka",
-    "tagline": "اكتشف منتجاتنا في متجركم",
-    "description": "",
-    "logo": "https://thispersondoesnotexist.com/random-person.jpeg",
-    "coverImage": "https://thispersondoesnotexist.com/random-person.jpeg",
-    "phone": "0655791162",
-    "whatsapp": "",
-    "address": "1st November 1954, El-Oued, 39101, Algeria",
+    "name": "فيصل مرابط -للجملة-",
+    "tagline": "جلابيات وأعجم موديلات عصرية وتقليدية.",
+    "description": "جلابيات وأعجم موديلات عصرية وتقليدية.\nقنادر وبيجامات، أناقة . راحة . جودة عالية.",
+    "logo": "https://pub-024f83d650ff4265a0bd8db030064a7c.r2.dev/1002/%D8%B4%D8%B9%D8%A7%D8%B1.webp",
+    "coverImage": "https://pub-024f83d650ff4265a0bd8db030064a7c.r2.dev/1002/%D8%BA%D9%84%D8%A7%D9%81.webp",
+    "phone": "0666343638",
+    "whatsapp": "0779414781",
+    "address": "أونلاين",
     "currency": "دج",
     "showPrices": true
   },
   "theme": {
-    "brand": "#ed4912",
-    "brandDark": "#f29e0d",
-    "accent": "#eeaf7c",
-    "pageBg": "#00ccff",
+    "brand": "#a97318",
+    "brandDark": "#fdd373",
+    "accent": "#f0a70a",
+    "pageBg": "#f6f3ee",
     "surface": "#ffffff",
-    "text": "#1d183e",
-    "muted": "#54c2ed"
+    "text": "#000000",
+    "muted": "#555256"
   },
   "products": [
     {
-      "id": "p-1793820742333",
-      "brand": "توتو",
-      "model": "التوتو",
-      "name": "النونو",
-      "price": "123",
-      "image": "https://thispersondoesnotexist.com/random-person.jpeg",
-      "shortDescription": "هضاكا هو وخلاص",
-      "featured": false,
-      "category": "other",
+      "id": "p-1796399918499",
+      "category": "clothing",
+      "brand": "",
       "manufacturer": "",
+      "model": "",
+      "name": "بيجامة",
+      "price": "1100",
+      "image": "https://pub-024f83d650ff4265a0bd8db030064a7c.r2.dev/1002/%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9.webp",
+      "shortDescription": "بيجامة دافية",
       "description": "",
       "attributes": {
-        "modelNumber": "lkklkjg"
+        "size": "صطوندار",
+        "material": "صوف",
+        "color": "خوخي فاتح",
+        "gender": "نسائي",
+        "season": "شتوي"
       },
-      "customAttributes": [
-        {
-          "label": "svum hgapk",
-          "value": "5 hours"
-        }
-      ]
+      "customAttributes": [],
+      "featured": false
+    },
+    {
+      "id": "p-1796400129299",
+      "category": "clothing",
+      "brand": "",
+      "manufacturer": "",
+      "model": "",
+      "name": "اونصونبل لاكوت",
+      "price": "1300",
+      "image": "https://pub-024f83d650ff4265a0bd8db030064a7c.r2.dev/1002/%D8%A7%D9%88%D9%86%D8%B5%D9%88%D9%86%D8%A8%D9%84%20%D9%84%D8%A7%D9%83%D9%88%D8%AA.webp",
+      "shortDescription": "اونصونبل لاكوت فخم",
+      "description": "",
+      "attributes": {
+        "size": "صطوندار",
+        "material": "صوف",
+        "color": "باج",
+        "gender": "نسائي",
+        "season": "شتوي"
+      },
+      "customAttributes": [],
+      "featured": false
+    },
+    {
+      "id": "p-1796400295595",
+      "category": "clothing",
+      "brand": "",
+      "manufacturer": "",
+      "model": "",
+      "name": "تريكو حرارة",
+      "price": "600",
+      "image": "https://pub-024f83d650ff4265a0bd8db030064a7c.r2.dev/1002/%D8%AA%D8%B1%D9%8A%D9%83%D9%88%20%D8%AD%D8%B1%D8%A7%D8%B1%D8%A9.webp",
+      "shortDescription": "تريكو صوف دافي",
+      "description": "",
+      "attributes": {
+        "size": "XL . XXL . 3XL",
+        "material": "صوف",
+        "gender": "نسائي",
+        "season": "شتوي"
+      },
+      "customAttributes": [],
+      "featured": false
+    },
+    {
+      "id": "p-1796400401403",
+      "category": "clothing",
+      "brand": "",
+      "manufacturer": "",
+      "model": "",
+      "name": "روبة سهرة",
+      "price": "800",
+      "image": "https://pub-024f83d650ff4265a0bd8db030064a7c.r2.dev/1002/%D8%B1%D9%88%D8%A8%20%D9%85%D9%88%D9%81.webp",
+      "shortDescription": "روبة راقية للسهرات",
+      "description": "",
+      "attributes": {
+        "size": "صطوندار",
+        "material": "فيسكوس",
+        "gender": "نسائي",
+        "season": "ربيعي"
+      },
+      "customAttributes": [],
+      "featured": true
+    },
+    {
+      "id": "p-1796400494979",
+      "category": "clothing",
+      "brand": "",
+      "manufacturer": "",
+      "model": "",
+      "name": "روبة أمونش",
+      "price": "",
+      "image": "https://pub-024f83d650ff4265a0bd8db030064a7c.r2.dev/1002/%D8%B1%D9%88%D8%A8-%D8%A3%D8%AD%D9%85%D8%B1-%D8%A3%D9%85%D9%88%D9%86%D8%B4.webp",
+      "shortDescription": "روبة أمونش للدار",
+      "description": "",
+      "attributes": {
+        "size": "XXL . 3XL",
+        "gender": "نسائي",
+        "season": "شتوي"
+      },
+      "customAttributes": [],
+      "featured": false
+    },
+    {
+      "id": "p-1796400592787",
+      "category": "clothing",
+      "brand": "",
+      "manufacturer": "",
+      "model": "",
+      "name": "روبة لمة العايلة",
+      "price": "700",
+      "image": "https://pub-024f83d650ff4265a0bd8db030064a7c.r2.dev/1002/%D8%B1%D9%88%D8%A8-%D8%A3%D8%AD%D9%85%D8%B1.webp",
+      "shortDescription": "روبة سهرة مع العاية",
+      "description": "",
+      "attributes": {
+        "size": "صطوندار",
+        "gender": "نسائي",
+        "season": "خريفي"
+      },
+      "customAttributes": [],
+      "featured": false
+    },
+    {
+      "id": "p-1796400680060",
+      "category": "clothing",
+      "brand": "",
+      "manufacturer": "",
+      "model": "",
+      "name": "روبة دار مميزة",
+      "price": "",
+      "image": "https://pub-024f83d650ff4265a0bd8db030064a7c.r2.dev/1002/%D8%B1%D9%88%D8%A8-%D8%A3%D8%B2%D8%B1%D9%82.webp",
+      "shortDescription": "روبة دار مخصرة",
+      "description": "",
+      "attributes": {
+        "size": "صطةندار",
+        "gender": "نسائي",
+        "season": "ربيعي"
+      },
+      "customAttributes": [],
+      "featured": true
+    },
+    {
+      "id": "p-1796400777108",
+      "category": "clothing",
+      "brand": "",
+      "manufacturer": "",
+      "model": "",
+      "name": "لاجيب بوتشامو",
+      "price": "500",
+      "image": "https://pub-024f83d650ff4265a0bd8db030064a7c.r2.dev/1002/%D9%84%D8%A7%D8%AC%D9%8A%D8%A8-%D8%A8%D9%88%D8%AA%D8%B4%D8%A7%D9%85%D9%88.webp",
+      "shortDescription": "جيب بوتشامو",
+      "description": "",
+      "attributes": {
+        "size": "3XL",
+        "gender": "نسائي",
+        "season": "شتوي"
+      },
+      "customAttributes": [],
+      "featured": true
+    },
+    {
+      "id": "p-1796400886388",
+      "category": "clothing",
+      "brand": "",
+      "manufacturer": "",
+      "model": "",
+      "name": "روب لاكوت",
+      "price": "450",
+      "image": "https://pub-024f83d650ff4265a0bd8db030064a7c.r2.dev/1002/%D8%B1%D9%88%D8%A8-%D9%84%D8%A7%D9%83%D9%88%D8%AA.webp",
+      "shortDescription": "روب بنات صغار",
+      "description": "",
+      "attributes": {
+        "size": "XS . S . M",
+        "material": "كتان",
+        "gender": "بناتي",
+        "season": "خريفي"
+      },
+      "customAttributes": [],
+      "featured": true
     }
   ]
 }
