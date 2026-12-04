@@ -52,14 +52,25 @@ function showLanding(){
   document.getElementById('not-found-home').classList.add('hidden');
   document.getElementById('header-contact').classList.remove('hidden');
   document.title='كتالوج رقمي لمتجرك';
+
+  // رابط واتساب بالصيغة الدولية للجزائر مع رسالة جاهزة
+  const whatsappUrl = `https://wa.me{encodeURIComponent('مرحباً، أرغب في طلب كتالوج رقمي لمتجري.')}`;
+
   const siteBrand=document.getElementById('store-brand');if(siteBrand){siteBrand.href='#landing-page';document.getElementById('store-name').textContent='كتالوج رقمي'}
-  const headerContact=document.getElementById('header-contact');if(headerContact){headerContact.href='#request-catalog';headerContact.innerHTML='<span>اطلب كتالوجاً</span><b aria-hidden="true">↗</b>'}
+  const headerContact=document.getElementById('header-contact');if(headerContact){headerContact.href=whatsappUrl;headerContact.target='_blank';headerContact.rel='noopener';headerContact.innerHTML='<span>اطلب كتالوجاً</span><b aria-hidden="true">↗</b>'}
   const nav=document.querySelector('.main-nav');if(nav){const links=nav.querySelectorAll('a');if(links[0]){links[0].href='#landing-page-top';links[0].textContent='الرئيسية'}if(links[1]){links[1].href='#how-it-works';links[1].textContent='كيف يعمل'}if(links[2]){links[2].href='#request-catalog';links[2].textContent='اطلب كتالوجاً'}}
   const portfolioUrl='';const portfolioLink=document.getElementById('portfolio-link');
   if(portfolioUrl){portfolioLink.href=portfolioUrl;portfolioLink.target='_blank';portfolioLink.rel='noopener'}else portfolioLink.href='#portfolio';
-  const requestUrl='';const requestLink=document.getElementById('request-catalog-link');
-  if(requestUrl){requestLink.href=requestUrl;requestLink.target='_blank';requestLink.rel='noopener'}else{requestLink.href='#request-catalog';requestLink.textContent='تواصل لطلب كتالوج'}
+
+  const requestLink=document.getElementById('request-catalog-link');
+  if(requestLink){
+    requestLink.href = whatsappUrl;
+    requestLink.target = '_blank';
+    requestLink.rel = 'noopener';
+    requestLink.textContent = 'تواصل لطلب كتالوج';
+  }
 }
+
 
 function showNotFound(){
   document.getElementById('landing-page').classList.add('hidden');
