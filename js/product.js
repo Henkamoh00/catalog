@@ -12,7 +12,25 @@ function renderProduct(data){
   const id=new URLSearchParams(location.search).get('id');
   const p=(data.products||[]).find(item=>String(item.id)===id);
   if(!p)throw new Error('Product not found');
-  const image=document.getElementById('detail-image');image.src=safeImageUrl(p.image)||'assets/product-placeholder.svg';image.alt=p.name||'';
+  // const image=document.getElementById('detail-image');image.src=safeImageUrl(p.image)||'assets/product-placeholder.svg';image.alt=p.name||'';
+  const image=document.getElementById('detail-image');
+  const imgSrc=safeImageUrl(p.image)||'assets/product-placeholder.svg';
+  image.src=imgSrc;
+  image.alt=p.name||'';
+
+  const imageWrap=image.parentElement;
+  if(imageWrap){
+    let bgImg=imageWrap.querySelector('.detail-image-bg');
+    if(!bgImg){
+      bgImg=document.createElement('img');
+      bgImg.className='detail-image-bg';
+      bgImg.alt='';
+      bgImg.setAttribute('aria-hidden','true');
+      imageWrap.prepend(bgImg);
+    }
+    bgImg.src=imgSrc;
+  }
+
   setText('detail-category',getCategoryLabel(getProductCategory(p)));setText('detail-brand',[p.brand,p.manufacturer].filter(Boolean).join(' · '));setText('detail-name',p.name||[p.brand||p.manufacturer,p.model].filter(Boolean).join(' '));setText('detail-description',[p.shortDescription,p.description].filter(Boolean).join('\n\n'));
   setText('detail-price',data.store?.showPrices===false?'':formatPrice(p.price,data.store?.currency));
   const specs=getProductSpecs(p);

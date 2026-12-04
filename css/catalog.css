@@ -746,17 +746,43 @@ img { display: block; max-width: 100%; }
 
 .product-visual {
   position: relative;
-  aspect-ratio: 4 / 3;
+  width: 100%;
+  aspect-ratio: 1 / 1;
   overflow: hidden;
   background: var(--tint);
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
-.product-visual img {
+/* طبقة الخلفية الضبابية */
+.product-visual-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: blur(18px) brightness(0.88);
+  transform: scale(1.2); /* لمنع ظهور حواف بيضاء حول الضبابية */
+  z-index: 0;
+  pointer-events: none;
+}
+
+.product-visual-main {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%; /* تملأ الإطار بالكامل دون قص */
+  object-fit: contain;
+  transition: transform .5s ease;
+}
+
+/* .product-visual img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   transition: transform .5s ease;
-}
+} */
 
 .product-category,
 .featured-label {
@@ -785,6 +811,7 @@ img { display: block; max-width: 100%; }
 }
 
 .product-card-body {
+  max-height: fit-content;
   display: flex;
   flex: 1;
   flex-direction: column;
@@ -1739,19 +1766,36 @@ img { display: block; max-width: 100%; }
 .detail-visual { position: static; }
 
 .detail-image-wrap {
-  display: grid;
-  place-items: center;
-  aspect-ratio: 1 / 1;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: clamp(280px, 52vh, 380px); /* ارتفاع متوازن لا يبتلع شاشة الهاتف */
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: var(--radius-md);
   background: var(--tint);
 }
 
-.detail-image {
+.detail-image-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
   width: 100%;
   height: 100%;
-  object-fit: contain;
+  object-fit: cover;
+  filter: blur(22px) brightness(0.88);
+  transform: scale(1.2);
+  pointer-events: none;
+}
+
+.detail-image {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* يظهر الصورة كاملة داخل الإطار المحدد دون قص */
 }
 
 .detail-image-caption { display: none; }
@@ -1901,7 +1945,11 @@ img { display: block; max-width: 100%; }
     box-shadow: 0 10px 40px rgba(25, 35, 45, .04);
   }
 
-  .detail-image-wrap { aspect-ratio: 4 / 3; }
+  .detail-image-wrap {
+    aspect-ratio: auto;
+    height: 420px; /* ارتفاع ثابت وأنيق يمنع تضخم الصورة في الشاشات المتوسطة */
+  }
+
   .detail-price-wrap { background: var(--page-bg); border-color: transparent; }
 
   .detail-content .contact-actions {
@@ -1930,8 +1978,12 @@ img { display: block; max-width: 100%; }
   .detail-visual { position: sticky; top: calc(var(--header-h) + 16px); }
 
   .detail-image-wrap {
-    aspect-ratio: auto;
     height: clamp(420px, 46vw, 540px);
+  }
+
+  .detail-image {
+    height: 100%;
+    max-height: none;
   }
 
   .detail-image-caption {
@@ -2029,7 +2081,7 @@ img { display: block; max-width: 100%; }
     box-shadow: 0 22px 42px rgba(23, 31, 41, .11);
   }
 
-  .product-card:hover .product-visual img { transform: scale(1.045); }
+  .product-card:hover .product-visual-main { transform: scale(1.045); }
   .feature-card:hover { transform: translateY(-6px); box-shadow: var(--shadow); }
 }
 
