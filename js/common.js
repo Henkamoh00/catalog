@@ -46,7 +46,22 @@ export function setText(id, value) {
   if (el) el.textContent = value ?? '';
 }
 
+// إنشاء الزر العائم لمنصة كتالوج
+function addCatalogBadge() {
+  if (document.querySelector('.catalog-floating-badge')) return;
+
+  const badge = document.createElement('a');
+  badge.className = 'catalog-floating-badge';
+  badge.href = 'https://henkamoh00.github.io/catalog/';
+  badge.target = '_blank';
+  badge.rel = 'noopener noreferrer';
+  badge.textContent = 'أنشئ كتالوجك';
+
+  document.body.appendChild(badge);
+}
+
 export function setStoreHeader(store) {
+  addCatalogBadge();
   setText('store-name', store.name);
   setText('footer-store-name', store.name);
   setText('hero-title', store.tagline || `اكتشف منتجات ${store.name}`);
